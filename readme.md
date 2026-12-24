@@ -39,7 +39,7 @@ A team command-line utility developed for the "Introduction to Programming" (EPR
 
 ### Screenshot
 
-![Project screenshot](screenshots/Screenshot%202026-12-24%160925.png)
+![Project screenshot](screenshots/Screenshot%202026-12-24%20160925.png)
 
 ## Build process
 
