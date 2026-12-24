@@ -2,7 +2,7 @@
 
 A team command-line utility developed for the "Introduction to Programming" (EPR) course at Goethe University Frankfurt (Winter Semester 2026/27). It helps a study group choose a fair meeting location by loading participant and venue data from a CSV file, filtering venues by overlapping availability windows, computing both the Min-Sum (lowest total distance) and Minimax (lowest maximum distance) options using the Haversine formula, and exporting the results as a styled KML file for map visualization.
 
-**Date:** [YYYY-MM-DD]
+**Date:** [18/12/2026]
 
 ## Table of contents
 
